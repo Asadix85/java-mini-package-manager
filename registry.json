@@ -1,0 +1,12 @@
+{
+  "app": ["ui", "logger"],
+  "ui": ["core", "logger"],
+  "core": [],
+  "logger": [],
+  "web": ["http", "json"],
+  "http": ["core"],
+  "json": [],
+  "x": ["y"],
+  "y": ["z"],
+  "z": ["x"]
+}
